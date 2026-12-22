@@ -1,0 +1,8 @@
+# SabioTrade Discount Code & Deals History
+
+This dataset tracks historical deal observations for SabioTrade from PropFirmDiscount.com.
+
+Standing exclusive discount code: PFD (30%)
+Works any time on all SabioTrade challenges and accounts.
+
+Prop firm page: https://propfirmdiscount.com/prop-firm/sabiotrade/
